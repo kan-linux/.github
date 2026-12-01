@@ -74,7 +74,7 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 
 
 ### News
-- `[2026 Nov 28]` [Kan-Linux v0.3.4 released](https://github.com/kan-linux/kan/releases/tag/v0.3.4) (LTS version, meaning it's the last version with the Omarchy desktop shell)
+- `[2026 Nov 28]` [Kan-Linux v0.3.4 released](https://github.com/kan-linux/kan/releases/tag/v0.3.4) (LTS version)
 - `[2026 Nov 21]` [Kan-Linux v0.3.3 released](https://github.com/kan-linux/kan/releases/tag/v0.3.3) (weekly version)
 - `[2026 Nov 14]` [Kan-Linux v0.3.2 released](https://github.com/kan-linux/kan/releases/tag/v0.3.2) (milestone version)
 - `[2026 Nov 09]`Kan-Linux achieved full self-hosting for the first time at 15:20 (UTC+0800) on Nov 09, 2026 
@@ -89,4 +89,4 @@ quickshell[<a href="https://github.com/kan-linux/quickshell"         style="text
 
 ## Quick Start
 
-https://github.com/kan-linux/kan/discussions/43
+https://github.com/kan-linux/kan/discussions/54
